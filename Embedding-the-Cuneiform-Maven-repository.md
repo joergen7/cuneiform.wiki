@@ -1,3 +1,5 @@
+If you want to include the Cuneiform source code as a dependency in your Maven project, add the following to your pom.xml:
+
 	<repositories>
 		<repository>
 			<id>ossrh</id>
