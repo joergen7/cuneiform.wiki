@@ -1,0 +1,2 @@
+- Linux or MAC-OS
+- Java 1.7 SE
