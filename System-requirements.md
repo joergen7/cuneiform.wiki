@@ -1,2 +1,2 @@
 - Linux or MAC-OS
-- Java 1.7 SE
+- Java 1.7 SE or higher
