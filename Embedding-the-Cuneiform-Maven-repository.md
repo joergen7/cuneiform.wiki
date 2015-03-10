@@ -12,6 +12,6 @@ If you want to include the Cuneiform source code as a dependency in your Maven p
 		<dependency>
 			<groupId>de.hu-berlin.wbi.cuneiform</groupId>
 			<artifactId>cuneiform-core</artifactId>
-			<version>2.0.0-SNAPSHOT</version>
+			<version>2.0.0-beta</version>
 		</dependency>
 	</dependencies>
